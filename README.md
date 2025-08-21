@@ -6,7 +6,7 @@
 
 -Image upload – users can upload an image, and the model will classify it directly in the browser.
 
-##Features
+## Features
 
 -Developed using Next.js for efficient frontend rendering and routing.
 

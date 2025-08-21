@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+Image Recognition App
 
-## Getting Started
+This is a practice project built with Next.js and TensorFlow.js. The application allows users to classify people in two ways:
 
-First, run the development server:
+Live camera stream – detects and classifies people from the current camera window in real time.
 
-```bash
+Image upload – users can upload an image, and the model will classify it directly in the browser.
+
+Features
+
+Developed using Next.js for efficient frontend rendering and routing.
+
+Integrated TensorFlow.js to run machine learning models directly in the browser.
+
+Real-time camera detection with webcam access for person classification.
+
+Image upload support to classify static images.
+
+Fully client-side inference ensuring low latency and privacy (no data sent to external servers).
+
+Responsive and minimal UI for seamless usage across devices.
+
+Tech Stack
+
+Next.js – React framework for server-side rendering and routing.
+
+TensorFlow.js – Machine learning in the browser.
+
+HTML5 & CSS3 – UI structure and styling.
+
+JavaScript (ES6+) – Application logic.
+
+Installation & Setup
+
+Clone the repository and install dependencies:
+
+git clone <your-repo-link>
+cd <your-repo-name>
+npm install
+
+Run the development server:
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000
+in your browser.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Usage
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+Allow access to your webcam to classify people in real-time.
 
-## Learn More
+Or click on Upload Image, select a file, and view classification results.
 
-To learn more about Next.js, take a look at the following resources:
+Future Improvements
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Extend classification to multiple object categories.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+Improve accuracy using custom-trained models.
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+Add support for video uploads and batch processing.
